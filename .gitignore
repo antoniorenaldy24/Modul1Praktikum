@@ -1,7 +1,5 @@
 # MLOps Platform Exclusions
 brain.md
-models/*.joblib
-data/*.csv
 
 # Virtual Environments
 .venv/
