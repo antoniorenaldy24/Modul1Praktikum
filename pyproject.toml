@@ -1,0 +1,43 @@
+[tool.poetry]
+name = "medical-ai-omega"
+version = "0.1.0"
+description = "Central Intelligence and Operational Doctrine for the Global Medical AI Platform"
+authors = ["Admin <admin@example.com>"]
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.10"
+
+[tool.poetry.group.ml_core]
+optional = false
+
+[tool.poetry.group.ml_core.dependencies]
+scikit-learn = "^1.2.0"
+pandas = "^2.0.0"
+joblib = "^1.2.0"
+
+[tool.poetry.group.api]
+optional = false
+
+[tool.poetry.group.api.dependencies]
+fastapi = "^0.95.0"
+uvicorn = "^0.22.0"
+pydantic = "^1.10.0"
+
+[tool.poetry.group.ui]
+optional = false
+
+[tool.poetry.group.ui.dependencies]
+streamlit = "^1.22.0"
+
+[tool.poetry.group.dev]
+optional = false
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.3.0"
+ruff = "^0.0.260"
+black = "^23.3.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

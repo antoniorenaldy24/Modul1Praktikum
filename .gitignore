@@ -1,0 +1,31 @@
+# MLOps Platform Exclusions
+brain.md
+models/*.joblib
+data/*.csv
+
+# Virtual Environments
+.venv/
+env/
+venv/
+ENV/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# IDE / OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Poetry / Tools
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
