@@ -4,4 +4,4 @@ joblib
 fastapi
 uvicorn
 pydantic
-streamlit
+streamlit>=1.35.0
